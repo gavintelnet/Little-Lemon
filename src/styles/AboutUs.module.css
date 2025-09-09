@@ -1,0 +1,118 @@
+.aboutUs{
+    padding: 0px 11px;
+    width: 100vw;
+    display: flex;
+    flex-direction:column;
+}
+.aboutUs article{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+.aboutUs article h2{
+    padding: 0px;
+    width:100%;
+    font-size: 1.5rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.aboutUs article h3{
+    margin: 0px;
+    padding: 0px;
+    font-size:1.2rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 300;
+    width: 100%;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+.aboutUs article p{
+    margin: 0px;
+    padding: 0px;
+    font-size: 1.15rem;
+    font-family:'Comfortaa', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:600;
+    font-style: normal;
+    line-height:1.7;
+    letter-spacing:2px;
+    word-wrap: break-word;
+    color:#818181 ;
+}
+.aboutUs figure{
+    margin: 0px;
+    width: 100%;
+    height:340px;
+    display: flex;
+    padding: 120px 40px;
+    position: relative;
+}
+.aboutUs figure img{
+    width:200px ;
+    height: 200px;
+    /* object-fit: cover;
+    position: absolute; */
+}
+.aboutUs img:nth-of-type(1){
+    position: absolute;
+    z-index: 2;
+    /* bottom: -25%;
+    left: 34%; */
+}
+.aboutUs img:nth-of-type(2){
+    position: relative;
+    z-index: 1;
+    top: -90px;
+    left: 80px;
+   /* right: 0px; */
+}
+@media (min-width:1366px) {
+    .aboutUs{
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        align-items: center;
+        width: 100%;
+        margin: 0px;
+        padding: 9% 11%;
+    }
+    .aboutUs article{
+        padding: 1rem;
+    }
+    .aboutUs article h2{
+        font-size: 3.5rem;
+    }
+    .aboutUs article h3{
+        font-size: 2rem;
+    }
+    .aboutUs figure{
+        margin: 0;
+        display: flex;
+        margin-left: 280px;
+        width: fit-content;
+        position: relative;
+    }
+    .aboutUs img{
+        width: 280px !important;
+        height: 340px !important;
+    }
+    .aboutUs img:nth-of-type(1){
+        z-index: 2;
+        position: absolute;
+        top: 0px;
+        right: 0px;
+
+    }
+    .aboutUs img:nth-of-type(2){
+        position:absolute;
+        z-index: 1;
+        left: 0px;
+        bottom: 0px;
+    }
+
+}

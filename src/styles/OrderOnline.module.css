@@ -1,0 +1,319 @@
+.OrderOnlineLabel{
+    width: 100%;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+    font-weight:500;
+    margin: 0px;
+    padding: 09px 11px;
+    margin-bottom: 0px;
+    color:rgb(182, 87, 19);
+}
+.OrderOnlineActions{
+    margin: 0px;
+    padding: 09px 11px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.searchForm{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0px;
+    margin-bottom: 18px;
+    padding: 0px;
+}
+.searchBarContainer{
+    padding: 0px;
+    margin: 0px;
+    margin-right:11px;
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    height: fit-content;
+    background-color:transparent;
+    border-radius: 6px;
+    box-shadow: 0px 0px 5px 1px rgb(188, 187, 187);
+}
+.searchBarContainer input{
+    background-color: transparent;
+    width: 180px;
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    padding: 0px 1em;
+    margin: 0px;
+    min-height: 2em;
+    line-height: 1;
+    overflow: scroll;
+    scrollbar-width: none;
+    border: none;
+    
+}
+.searchBarContainer input:focus-within{
+    border: none;
+    outline: none;
+}
+.searchBarContainer label{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto';
+    font-weight: 900;
+    width: fit-content;
+    min-height: 2em;
+    vertical-align: -webkit-baseline-middle;
+    vertical-align: baseline;
+}
+.searchBarContainer label svg{
+    stroke-width:2;
+    font-size: 2rem;
+}
+.searchBtn{
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    min-height:2em;
+    padding: 0 1em;
+    font-family: 'Roboto',sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1;
+    border: none;
+    border-radius: 6px;
+    color: black;
+    background-color: gold;
+    cursor: pointer;
+}
+.searchBtn:hover{
+    cursor:pointer;
+    background-color: rgb(212, 180, 2) !important;
+}
+.orderOnlineCateogriesList{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    justify-content: space-between;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.cateogries{
+    margin-right: 15px;
+}
+.cateogriyBtn{
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    min-height:2.5em;
+    padding: 0 1em;
+    font-size: 1rem;
+    line-height: 1;
+    border: none;
+    border-radius: 999px;
+    color: black;
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+/* width 165px heigt 111px img for phone and width 24px height 193 px for laptops */
+.itemsList{
+    margin: 0px;
+    width: 100%;
+    padding: 9px 11px;
+    list-style-type:none ;
+    display:flex ;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.items{
+    margin: 0px;
+    padding: 0px;
+    width: fit-content;
+    height: fit-content;
+    background-color: #f8f8f8;
+    margin-bottom: 16px;
+}
+.items:hover{
+    cursor: pointer;
+}
+.itemContainer{
+    width: fit-content;
+    height:fit-content;
+}
+.itemImageContainer{
+    width:fit-content ;
+    height: fit-content;
+    margin: 0px;
+    margin-bottom: 9px;
+}
+.itemImage{
+    width: 165px;
+    height: 111px;
+}
+.itemDetails{
+    width: 100%;
+    height: fit-content;
+    padding: 0px 11px;
+}
+.itemName{
+    font-size:1.2rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    color:black;
+    margin: 0px;
+    padding: 0px;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+.itemDescription{
+    margin: 0px;
+    margin-bottom: 5px;
+    padding: 0px;
+    font-size: 1rem;
+    font-family:'Comfortaa', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:300;
+    font-style: normal;
+    line-height: 1.2;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+.itemRating{
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    font-size: 1rem;
+    color: orangered;
+    line-height: 1;
+    margin-bottom: 9px;
+}
+.itemPrice{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    font-weight: 400;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1;
+    color: indianred;
+    margin: 9px 0px;
+}
+.itemDeliveryTime{
+    margin: 0px;
+    padding: 0px;
+    font-size: 1rem;
+    font-family:'Jost', sans-serif;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    font-style:normal;
+    line-height: 1;
+    margin-bottom: 9px;
+}
+.itemDiscount{
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 9px;
+    color: indianred;
+    line-height: 1;
+    font-family: 'Montserrat Alternates';
+    font-weight: 500;
+    font-size: 1rem;
+}
+.cartBtn{
+    margin: 0px;
+    padding: 0px;
+    padding-bottom: 1.5px;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border:none !important;
+    border-radius: 16px;
+    background-color: gold !important;
+    color:black !important;
+    font-size: 1rem;
+    height: 25px !important;
+    margin-bottom: 9px !important;
+}
+.cartBtn:hover{
+    cursor: pointer;
+    background-color: rgb(212, 180, 2) !important;
+}
+@media (min-width:1366px) {
+    .OrderOnlineLabel{
+        font-size: 1.9rem;
+        padding:0 11%;
+        margin:11px 0px;
+    }
+    .OrderOnlineActions{
+        padding: 0px;
+        margin:0% 11%;
+        width: 540px;
+    }
+    .searchForm{
+        width: 100%;
+    }
+    .searchBarContainer{
+        width: 80%;
+        height: 40px;
+    }
+    .searchBtn{
+        width:20%;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    .searchBarContainer label{
+        font-size: 2rem;
+        width:10% ;
+        height: 100%;
+    }
+    .searchBarContainer input{
+        width: 90%;
+        height: 100%;
+        font-size: 1.2rem;
+    }
+    .orderOnlineCateogriesList{
+        overflow: visible;
+        width: 100%;
+    }
+    .itemsList{
+        justify-content: center;
+        padding: 4% 11%;
+    }
+    .items{
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+    .itemImage{
+        width: 240px;
+        height: 195px;
+    }
+}
+.activeBtn{
+    background-color: black;
+    color: white;
+}

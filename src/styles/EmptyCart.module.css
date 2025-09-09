@@ -1,0 +1,50 @@
+.emptyCart{
+    margin:auto;
+    width: 100%;
+    height:calc(100dvh - 385px);
+    padding: 25px 11px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.emptyCartList{
+    padding: 0px;
+    margin: 0px;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.emptyCartDetails{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.emptyCartDetails svg{
+    font-size: 6rem;
+}
+.emptyCartDetails h1{
+    font-size: 2rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    margin: 0px;
+    padding: 0px;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+.emptyCartDetails p{
+    font-size: 1.3rem;
+    font-family:'Comfortaa', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-style: normal;
+    line-height:1;
+}
+.emptyCartDetails p a{
+    font-size: inherit;
+    text-decoration: none;
+    color:darkviolet;
+}
+.emptyCartDetails p a:hover{
+    text-decoration:underline;
+}

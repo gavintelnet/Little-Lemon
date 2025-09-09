@@ -1,0 +1,435 @@
+.homePageHeroBox{
+    background-color:#495e57;
+    width: 100%;
+    padding: 25px 11px;
+}
+.homePageHeroArticle h1{
+    color: #bedb0a;
+    font-size: 2rem;
+    font-family: 'Roboto',sans-serif;
+    font-weight: 500;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom:0px;
+}
+
+.homePageHeroArticle h2{
+    font-size:1.5rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    color: #e6e6e6;
+    width: min-content;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 25px;
+}
+.homePageHeroArticleTextConatiner{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 50px;
+}
+.homePageHeroArticleTextConatiner p{
+    color:#e6e6e6;
+    font-size: 1rem;
+    font-family:'Comfortaa', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:300;
+    font-style: normal;
+    line-height:1.8;
+    letter-spacing:2px;
+    word-wrap: break-word;
+    margin: 0px;
+    padding: 0px;
+}
+.homePageHeroImagesContainer{
+    justify-self:center;
+    padding: 0px;
+    margin: 0px;
+}
+.homePageHeroImages{
+    width: 180px;
+    vertical-align: middle;
+}
+.homePageHeroArticleBookBtn{
+    width: 160px;
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 6px;
+    border: 0px;
+    background-color: #f4ce14;
+    font-family: 'Roboto',sans-serif;
+    font-size: 1.2rem;
+}
+/* @media (min-width:640px){
+    .homePageHeroBox{
+        padding: 9% 11%;
+    }
+    .homePageHeroArticleTextConatiner{
+        gap: 1rem;
+    }
+    .homePageHeroArticleTextConatiner p{
+        width: 50%;
+        font-size: 1.4rem;
+    }
+    .homePageHeroImagesContainer{
+        width: 50%;
+    }
+    .homePageHeroImages{
+        width: 240px;
+    }
+
+} */
+.mostLikedDishesBox{
+    width: 100vw;
+    padding:25px 11px;
+}
+.mostLikedDishesBoxlabel{
+    width:100%;
+    font-size: 1.5rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1;
+    margin: 0px;
+}
+.mostLikedDishesBoxlabel + hr{
+    margin: 0px;
+    margin-bottom: 20px;
+    opacity: .75;
+    color: black;
+}
+.mostLikedDishesCards{
+    width: 100%;
+    list-style-type: none;
+    display: flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    margin: 0px;
+    padding: 0px;
+    justify-content: space-between;
+}
+.likedDishes{
+    width: max-content;
+    margin: 0px;
+    margin-bottom: 16px;
+    height: fit-content;
+   
+}
+.likedDish{
+    width: 165px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color:#f1f1efc1;
+}
+.likedDish img{
+    width:100%;
+    height:117px;
+}
+.dishDetail{
+    margin-top: 10px;
+    padding: 0px 11px;
+}
+.dishName{
+    font-size:1.2rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    color:black;
+    margin: 0px;
+    padding: 0px;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+.dishDescription{
+    margin: 0px;
+    margin-bottom: 5px;
+    padding: 0px;
+    font-size: 1rem;
+    font-family:'Comfortaa', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:300;
+    font-style: normal;
+    line-height: 1.2;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+}
+.dishRating{
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    font-size: 1rem;
+    color: orangered;
+    line-height: 1;
+}
+.dishPrice{
+    margin: 0px;
+    padding: 0px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 400;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1;
+    color: indianred;
+    margin: 9px 0px;
+}
+.dishDelivery{
+    margin: 0px;
+    padding: 0px;
+    font-size: 1rem;
+    font-family:'Jost', sans-serif;
+    font-weight: 500;
+    font-optical-sizing: auto;
+    font-style:normal;
+    line-height: 1;
+    margin-bottom: 9px;
+}
+.cartBtn{
+    margin: 0px;
+    padding: 0px;
+    padding-bottom: 1.5px;
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    border:none !important;
+    border-radius: 16px;
+    background-color: gold !important;
+    color:black !important;
+    font-size: 1rem;
+    height: 25px !important;
+    margin-bottom: 9px !important;
+}
+.cartBtn:hover{
+    cursor: pointer;
+    background-color: rgb(212, 180, 2) !important;
+}
+.customerFeedbacksBox{
+    width: 100vw;
+    padding:25px 11px ;
+    margin: 0px;
+    background-color: #cdcdccc1;
+
+}
+.customerFeedbacksLabel{
+    width: 100%;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+    font-size:1.5rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 20px;
+}
+.customerFeedbacksCard{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    list-style-type:none;
+    margin: 0px;
+    padding: 0px 13px;
+}
+.cutomerFeedbacks{
+    width: 100%;
+    border-bottom: 3px inset #b0b3b2;
+    margin-bottom: 25px;
+    background-color: white;
+    padding: 9px 11px;
+    border-radius: 6px;
+}
+.cutomerFeedbacks:hover{
+    scale:1.07;
+    transition: scale 0.5s ease-in-out ;
+}
+.customerFeedback{
+    margin: 0px;
+    padding: 0px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: 100%;
+    grid-template-areas: "cutomerFeedbacks customerImage";
+}
+.customerFeedback img{
+    grid-area:customerImage ;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    align-self: center;
+}
+.customerFeedbacksDetail{
+    width: 100%;
+    height: max-content;
+}
+.customerName{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    font-size:1.28rem;
+    font-family:'Montserrat Alternates', sans-serif;
+    font-weight:600;
+    line-height: 1;
+    color: rgb(61, 61, 61);
+}
+.feedbackLabel{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    font-size:1rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #434847;
+}
+.feedbackText{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    font-family:'Montserrat Alternates', sans-serif;
+    font-optical-sizing: auto;
+    font-weight:500;
+    font-style: normal;
+    font-size: 0.8rem;
+    line-height:1.2;
+    color: #000000a2;
+}
+.feedbackReview{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    font-size: 1rem;
+    font-family:'Roboto', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    display:flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: space-between;
+    color: #434847;
+}
+.feedbackStar{
+    color: #daa520;
+}
+@media(min-width:1366px){
+    .homePageHeroBox{
+        padding: 4% 11%;
+    }
+    .homePageHeroArticle{
+        height: 411px;
+    }
+    .homePageHeroArticle h1{
+        font-size: 2.8rem;
+    }
+    .homePageHeroArticle h2{
+        font-size: 1.8rem;
+        margin: 0px;
+    }
+    .homePageHeroArticleTextConatiner{
+        justify-content: space-between;
+        margin: 0px;
+    }
+    .homePageHeroArticleTextConatiner p{
+        width: 400px;
+        line-height: 2;
+        font-size: 1.3rem;
+        margin: 0px;
+        margin-top: -80px;
+    }
+    .homePageHeroImagesContainer{
+        display: flex;
+        flex-direction:row;
+    }
+    .homePageHeroImages{
+        width: 380px;
+    }
+    .homePageHeroArticleBookBtn{
+        margin-top: -80px;
+        width: 240px;
+        font-size: 1.5rem;
+        height: 50px;
+        position: relative;
+        top: -60px;
+    }
+    .mostLikedDishesBox{
+        padding: 4% 11%;
+    }
+    .mostLikedDishesBoxlabel + hr{
+        margin-bottom: 4%;
+    }
+    .mostLikedDishesBoxlabel{
+        font-size: 1.9rem;
+    }
+    .mostLikedDishesCards{
+        justify-content:center;
+    }
+    .likedDishes{
+        margin-right:20px;
+        margin-bottom: 20px;
+    }
+    .likedDish{
+        width: 240px;
+    }
+    .likedDish img{
+        width:100%;
+        height:193px;
+    }
+    .dishDescription{
+        -webkit-line-clamp: 3;
+        line-clamp: 3;
+    }
+    .customerFeedbacksBox{
+        padding: 4% 11%;
+    }
+    .customerFeedbacksLabel{
+        font-size: 1.9rem;
+        margin-bottom:6%;
+    }
+    .customerFeedbacksCard{
+        flex-direction:row;
+        justify-content: space-between;
+    }
+    .cutomerFeedbacks{
+        width:18%;
+        border-radius: 12px;
+        box-shadow: 0px 0px 5px 1px #a4a4a4;
+    }
+    .customerFeedback{
+        grid-template-columns: 100%;
+        grid-template-rows: auto auto;
+        grid-template-areas: "customerImage1366"
+                             "customerFeedbacks1366";
+        padding: 11px 9px;
+    }
+    .customerFeedback img{
+        grid-area: customerImage1366;
+        width: 100px;
+        height: 100px;
+        justify-self: center;
+        margin-bottom: 20px;
+    }
+    .customerName{
+        margin-bottom: 25px;
+        text-align: center;
+    }
+    .feedbackLabel{
+        margin-bottom: 5px;
+    }
+    .feedbackText{
+        margin-bottom: 20px;
+        line-height: 1.5;
+        letter-spacing: 1.5px;
+    }
+}

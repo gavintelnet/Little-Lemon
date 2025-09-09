@@ -1,0 +1,174 @@
+.formConatiner{
+    margin: 0px;
+    padding:9% 0px;
+    width: 100vw;
+    height: 100%;
+}
+.reservationForm{
+    width: 90vw;
+    margin:0 auto;
+}
+
+.inputsOutsideConatiner{
+    margin: 0px;
+    padding: 9px 11px;
+    width: 100%;
+    height: fit-content;
+    box-shadow: 0px 0px 10px 1px  #495e57;
+    border-radius: 8px;
+    background-color:#ebeaea5e;
+}
+.formLabel{
+    margin: 0px;
+    margin-bottom: 10px;
+    padding: 0px 6px;
+    width: 100%;
+    font-family: 'Roboto',sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    min-height: 1em;
+    line-height: 1;
+    text-align: center;
+    color:#495e57;
+}
+.chooseSeating{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    min-height: 1em;
+    font-size: 1.1rem;
+    font-family: 'Roboto', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    line-height: 1;
+    color: rgb(82, 82, 82);
+    margin-bottom: 6px;
+}
+.seatingInputsConatiner{
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+}
+.radioInputsContainer{
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.reservationFormRadioLabels{
+    padding: 0px;
+    margin: 0px;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    min-height: 2em;
+    line-height: 2;
+    width: 140px;
+    position: relative;
+}
+.reservationFormLabels{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto', Times, serif;
+    font-size: 1.3rem;
+    font-weight: 100;
+    min-height: 2em;
+    line-height: 2;
+    vertical-align:baseline;
+    color: #495e57;
+}
+.reservationFormRadioInputs{
+    transform: translate(0,2px);
+}
+.reservationFormInputs{
+    width: 100%;
+    margin: 0px;
+    padding: 0px 4px;
+    border: none;
+    border-bottom: 1px solid black;
+    font-size: 1.2rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    min-height: 2em;
+    line-height: 2;
+    background-color: rgb(255, 255, 255);
+}
+.reservationFormInputs:focus-within{
+    outline:none;
+}
+.formInputsContainer{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction:column;
+}
+.formImageContainer{
+    width: 100%;
+    margin: 0px;
+    padding: 25px 11px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+.reservationImg{
+    width: 40%;
+    border-radius: 12px;
+}
+.submitBtnConatiner{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.bookBtn{
+    margin:4vh 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    min-height:2em;
+    padding: 0 1em;
+    font-family: 'Roboto',sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1;
+    border: none;
+    border-radius: 6px;
+    color: black;
+    background-color: gold;
+    cursor: pointer;
+}
+.bookBtn:hover{
+    background-color:rgb(207, 181, 36) ;
+}
+@media (min-width:1366px) {
+    .formConatiner{
+        background: url(../assets//images/outdoor.jfif);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+    }
+    .reservationForm{
+        width: 25vw;
+    }
+    .inputsOutsideConatiner{
+        background-color:rgba(245, 245, 220, 0.587) !important;
+        border-radius: 16px !important;
+        padding: 25px 25px;
+    }
+    .bookBtn{
+        font-size: 1.8rem;
+        background-color: rgba(250, 235, 215, 0.772);
+        color: #495e57;
+    }
+}

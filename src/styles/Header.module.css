@@ -1,0 +1,151 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-size: 16px;
+}
+.mainHeader{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction:row;
+    width: 100vw;
+    height:7vh;
+    position:fixed;
+    top: 0;
+    z-index: 10000;
+    align-items:center;
+    justify-content:space-between;
+    background-color: #f4f3d7;
+    padding: 9px 11px;
+    border-bottom: 3px solid #f9e4bf;
+}
+#mainHeaderLogo{
+    width: fit-content;
+    height: fit-content;
+    justify-self: flex-start;
+    align-self: center;
+    margin: 0px;
+}
+#mainHeaderLogo img{
+    width: 120px;
+}
+#mainHeaderMenuListContainer{
+    justify-self: flex-end;
+    display: flex;
+    align-items:center;
+    padding: 0px;
+    margin: 0px;
+}
+.headerMenuButton{
+    font-size: 1.5rem;
+    width: fit-content;
+    height: fit-content;
+    margin: 0px;
+    padding: 0px;
+}
+.mainHeaderMenuList{
+    display: flex;
+    position:fixed;
+    z-index:1;
+    top: 7vh;
+    right: -80vw;
+    flex-direction: column;
+    list-style-type: none;
+    margin: 0px;
+    padding: 20px 0px;
+    align-items: flex-start;
+    width: 80vw;
+    height: 100vh;
+    background-color:#f4f3d7;
+    border-left:20px #f9e4bf solid;
+    opacity: 0;
+    transition: right 0.5s ease-in-out , opacity 0.5s ease-in-out;
+    pointer-events: none;
+
+}
+.mainHeaderMenuListItems{
+    margin-top: 20px;
+}
+.menuIcons{
+    font-size: 1.7rem;
+    margin-right: 11px;
+    
+}
+.menuIcons path{
+    fill: #878686 ;
+}
+
+.mainHeaderMenuListItems a{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.3rem;
+    padding: 9px 11px;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "width" 100;
+    ;
+    color:#878686;
+}
+.mainHeaderMenuListItems a:active{
+    color:#878686;
+}
+
+.mainHeaderMenuListItems a:hover{
+    color: black;
+    cursor: pointer;
+}
+#activeLink svg path{
+    fill:black;
+}
+#activeLink a{
+    text-decoration: underline;
+    color: black;
+}
+#showHeaderMainMenuList{
+    right: 0vw;
+    opacity: 1;
+    pointer-events: auto;
+    /* transition:right 0.5s ease-in 0.1s ; */
+}
+
+@media (min-width:1366px){
+    .mainHeader{
+        padding: 0% 11%;
+        border: 0px;
+    }
+    #mainHeaderLogo img{
+        width:180px;
+    }
+    .headerMenuButton{
+        display: none;
+    }
+    .mainHeaderMenuList{
+        opacity: 1;
+        position:relative;
+        top:0px;
+        right: 0px;
+        flex-direction: row;
+        padding: 0px;
+        margin: 0px;
+        pointer-events: visible;
+        border: none;
+        z-index: 300;
+        height: fit-content;
+        justify-content: space-between;
+        width: 590px;
+    }
+    .mainHeaderMenuListItems{
+        margin: 0px;
+    }
+    .mainHeaderMenuListItems a{
+        padding: 0px;
+    }
+    .mainHeaderMenuListItems a svg{
+        display: none;
+    }
+}

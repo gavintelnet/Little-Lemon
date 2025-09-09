@@ -1,0 +1,293 @@
+
+.filledCart{
+    width: 100vw;
+    padding:9px 11px;
+}
+.cartBtn{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    border: 1.5px solid rgb(168, 167, 167);
+    background-color: transparent;
+    border-radius: 16px;
+    font-size: 0.7rem;
+    font-family:'Roboto',sans-serif;
+    font-weight: 300;
+    height:30px;
+    color:#464646;
+}
+.cartProceedBuybtn:hover{
+    cursor: pointer;
+    background-color: rgb(212, 180, 2) !important;
+}
+
+.cartProceedBuybtn{
+    margin-bottom: 11px;
+    width: 100%;
+    border:none !important;
+    border-radius: 16px;
+    background-color: gold !important;
+    color:black !important;
+    font-size: 1rem;
+    height: 40px !important;
+    
+}
+.cartList{
+    width: 100%;
+    margin:0px;
+    padding: 0px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+}
+.cartItems{
+    padding: 11px 0px;
+    width: 100%;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    grid-template-rows: auto;
+    background-color: #f8f8f8;
+    margin-bottom: 11px;
+}
+.itemActionContainer{
+    width: 100%;
+    height: 100%;
+}
+.itemActionContainer figure{
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.itemImage{
+    align-self: center;
+    width: 90%;
+    height: 50%;
+    border-radius: 6px;
+    margin-bottom: 1.8rem;
+}
+.itemBtnContainer{
+    align-self: center;
+    width: 90%;
+}
+.viceVersaBtnContainer{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    border: 3.5px solid gold;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 0.6rem;
+}
+.popBtn{
+    width: 25%;
+    height: 100%;
+    text-align: center;
+    border:none;
+    font-family:'Roboto',sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    line-height: 1;
+    font-weight: 300;
+    background-color: transparent;
+}
+.btnOutput{
+    width: 50%;
+    height: 100%;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+}
+.pushBtn{
+    width: 25%;
+    height: 100%;
+    text-align: center;
+    border:none;
+    font-family:'Roboto',sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    line-height: 1;
+    font-weight: 300;
+    background-color: transparent;
+}
+.seeMoreLikeThisBtn{
+    width: 100%;
+}
+.itemProperties{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.itemTexts{
+    width: 100%;
+    align-self: flex-start;
+}
+.itemName{
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 5px;
+    font-family: 'Comfortaa', Times, serif;
+    font-weight: 300;
+    font-size: 1.1rem;
+    font-style: normal;
+    line-height: 1;
+}
+.itemPrice{
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    line-height: 1.2;
+    font-size: 1.5rem;
+    font-family: 'Roboto',sans-serif;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+.itemTime{
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 0.8rem;
+    font-weight: 100;
+    line-height: 1;
+    -webkit-line-clamp: 1;
+    line-clamp: 1;
+    font-style: normal;
+    margin-bottom: 15px;
+}
+.itemTime strong{
+    font-size: 0.8rem;
+}
+.itemDiscount{
+    width: 100%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    margin: 0px;
+    padding: 0px;
+    color: indianred;
+    line-height: 1;
+    font-family: 'Montserrat Alternates';
+    font-weight: 500;
+    font-size: 1rem;
+}
+.TextBtnsContainer{
+    width: 100%;
+    height:fit-content ;
+    display: flex;
+    flex-direction: column;
+}
+.inputBtnConatiner{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    height: 30px;
+    align-items: center;
+}
+.inputBtnConatiner label{
+    margin: 0px;
+    margin-left: 5px;
+    padding: 0px;
+    line-height: 1;
+    font-family: 'Roboto',sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #464646;
+}
+.delBtn{
+    width:20%;
+}
+.billDetails{
+    margin: 0px;
+    padding:11px 0px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+.billSummary{
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 4px 0px;
+}
+.billSummary h3{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    font-weight: 100;
+    line-height: 1;
+    color: #464646;
+}
+.billSummary p{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #464646;
+}
+.billOrderTotal{
+    margin-top: 20px;
+}
+.billOrderTotalLabel{
+
+    font-weight: 500 !important;
+    color: black!important;
+    font-family: 'Roboto' !important;
+    font-size: 1.2rem !important;
+}
+.billOrderTotalAmount{
+    font-weight: 500 !important;
+    color: black !important;
+    font-size: 1.2rem !important;
+}
+@media (min-width:1366px) {
+    .filledCart{
+        margin: 0 auto;
+        padding: 4% 11%;
+        width: 60vw;
+    }
+    .cartBtn{
+        font-size: 0.9rem;
+
+    }
+    .cartProceedBuybtn{
+        height:50px !important;
+        width: 24vw !important;
+        position: fixed;
+        left:50%;
+        transform: translateX(-50%);
+    }
+    .cartList{
+        margin-top: 75px;
+    }
+    .pushBtn{
+        background-color:#e1e1e1;
+    }
+    .popBtn{
+        background-color: #e1e1e1;
+    }
+}
